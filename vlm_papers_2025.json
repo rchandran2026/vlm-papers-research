@@ -1,0 +1,1086 @@
+[
+  {
+    "paperId": "019d474a22631ffd5dd10f60a0d9a0ba08f9a745",
+    "url": "https://www.semanticscholar.org/paper/019d474a22631ffd5dd10f60a0d9a0ba08f9a745",
+    "title": "DHHG-TAC: Fusion of Dynamic Heterogeneous Hypergraphs and Transformer Attention Mechanism for Visual Question Answering Tasks",
+    "venue": "IEEE Transactions on Industrial Informatics",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+      "url": "",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TII.2024.3453919?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TII.2024.3453919, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-01-01",
+    "authors": [
+      {
+        "authorId": "2264940454",
+        "name": "Xuetao Liu"
+      },
+      {
+        "authorId": "2323783957",
+        "name": "Ruiliang Dong"
+      },
+      {
+        "authorId": "2265238193",
+        "name": "Hongyan Yang"
+      }
+    ],
+    "abstract": "Amidst the burgeoning advancements in deep learning, traditional neural networks have demonstrated significant achievements in unimodal tasks such as image recognition. However, the handling of multimodal data, especially in visual question answering (VQA) tasks, presents challenges in processing the complex structural relationships among modalities. To address this issue, this article introduces a dynamic heterogeneous hypergraph neural network (HGNN) model that utilizes a Transformer-based combined attention mechanism and designs a hypergraph representation imaging network to enhance model inference without increasing parameter count. Initially, image scenes and textual questions are converted into pairs of hypergraphs with preliminary weights, which facilitate the capture of complex structural relationships through the HGNN. The hypergraph representation imaging network further aids the HGNN in learning and understanding the scene image modalities. Subsequently, a transformer-based combined attention mechanism is employed to adapt to the distinct characteristics of each modality and their intermodal interactions. This integration of multiple attention mechanisms helps identify critical structural information within the answer regions. Dynamic updates to the hyperedge weights of the hypergraph pairs, guided by the attention weights, enable the model to assimilate more relevant information progressively. Experiments on two public VQA datasets attest to the model's superior performance. Furthermore, this article envisions future advancements in model optimization and feature information extraction, extending the potential of HGNNs in multimodal fusion technology."
+  },
+  {
+    "paperId": "7c3ce06e68e667476ee51e8a8b991a789056aa5a",
+    "url": "https://www.semanticscholar.org/paper/7c3ce06e68e667476ee51e8a8b991a789056aa5a",
+    "title": "SAFFNet: self-attention based on Fourier frequency domain filter network for visual question answering",
+    "venue": "The Visual Computer",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00371-024-03777-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00371-024-03777-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-01-17",
+    "authors": [
+      {
+        "authorId": "2330629141",
+        "name": "Jingya Shi"
+      },
+      {
+        "authorId": "2296750794",
+        "name": "Dezhi Han"
+      },
+      {
+        "authorId": "2181791187",
+        "name": "Chongqing Chen"
+      },
+      {
+        "authorId": "2161132883",
+        "name": "Xiang Shen"
+      }
+    ],
+    "abstract": null
+  },
+  {
+    "paperId": "97e01b42dd3c025759911a01191df9dab16695ca",
+    "url": "https://www.semanticscholar.org/paper/97e01b42dd3c025759911a01191df9dab16695ca",
+    "title": "Guiding Audio-Visual Question Answering with Collective Question Reasoning",
+    "venue": "International Journal of Computer Vision",
+    "year": 2025,
+    "citationCount": 4,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11263-025-02510-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11263-025-02510-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-07-03",
+    "authors": [
+      {
+        "authorId": "2291137590",
+        "name": "Baoqi Pei"
+      },
+      {
+        "authorId": "2273342095",
+        "name": "Yifei Huang"
+      },
+      {
+        "authorId": "2277602507",
+        "name": "Guo Chen"
+      },
+      {
+        "authorId": "2268536924",
+        "name": "Jilan Xu"
+      },
+      {
+        "authorId": "2298732012",
+        "name": "Yali Wang"
+      },
+      {
+        "authorId": "2273575107",
+        "name": "Limin Wang"
+      },
+      {
+        "authorId": "2336552315",
+        "name": "Tong Lu"
+      },
+      {
+        "authorId": "2256731740",
+        "name": "Yu Qiao"
+      },
+      {
+        "authorId": "2348751367",
+        "name": "Fei Wu"
+      }
+    ],
+    "abstract": null
+  },
+  {
+    "paperId": "04fc6a935621d253e3a1b7cb6e6edaf57cb7be46",
+    "url": "https://www.semanticscholar.org/paper/04fc6a935621d253e3a1b7cb6e6edaf57cb7be46",
+    "title": "The Quest for Visual Understanding: A Journey Through the Evolution of Visual Question Answering",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.07109, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-01-13",
+    "authors": [
+      {
+        "authorId": "2340635542",
+        "name": "Anupam Pandey"
+      },
+      {
+        "authorId": "2339777200",
+        "name": "Deepjyoti Bodo"
+      },
+      {
+        "authorId": "1580092969",
+        "name": "Arpan Phukan"
+      },
+      {
+        "authorId": "2240213656",
+        "name": "Asif Ekbal"
+      }
+    ],
+    "abstract": "Visual Question Answering (VQA) is an interdisciplinary field that bridges the gap between computer vision (CV) and natural language processing(NLP), enabling Artificial Intelligence(AI) systems to answer questions about images. Since its inception in 2015, VQA has rapidly evolved, driven by advances in deep learning, attention mechanisms, and transformer-based models. This survey traces the journey of VQA from its early days, through major breakthroughs, such as attention mechanisms, compositional reasoning, and the rise of vision-language pre-training methods. We highlight key models, datasets, and techniques that shaped the development of VQA systems, emphasizing the pivotal role of transformer architectures and multimodal pre-training in driving recent progress. Additionally, we explore specialized applications of VQA in domains like healthcare and discuss ongoing challenges, such as dataset bias, model interpretability, and the need for common-sense reasoning. Lastly, we discuss the emerging trends in large multimodal language models and the integration of external knowledge, offering insights into the future directions of VQA. This paper aims to provide a comprehensive overview of the evolution of VQA, highlighting both its current state and potential advancements."
+  },
+  {
+    "paperId": "8b4823732e760ad499afbaaa52f7d8937dd0be64",
+    "url": "https://www.semanticscholar.org/paper/8b4823732e760ad499afbaaa52f7d8937dd0be64",
+    "title": "Pan-Rsvqa: Vision Foundation Models as Pseudo-Annotators for Remote Sensing Visual Question Answering",
+    "venue": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CVPRW67362.2025.00283?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CVPRW67362.2025.00283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-06-11",
+    "authors": [
+      {
+        "authorId": "2128105507",
+        "name": "Christel Chappuis"
+      },
+      {
+        "authorId": "2084726383",
+        "name": "Gencer S\u00fcmb\u00fcl"
+      },
+      {
+        "authorId": "2261392096",
+        "name": "Syrielle Montariol"
+      },
+      {
+        "authorId": "7754251",
+        "name": "Sylvain Lobry"
+      },
+      {
+        "authorId": "2977931",
+        "name": "D. Tuia"
+      }
+    ],
+    "abstract": "While the quantity of Earth observation (EO) images is constantly increasing, the benefits that can be derived from these images are still limited by the required technical expertise to run information extraction pipelines. Using natural language to break this barrier, Remote Sensing Visual Question Answering (RSVQA) aims to make EO images usable by a wider, general public. Traditional RSVQA methods utilize a visual encoder to extract generic features from images, which are then fused with the features of the questions entered by users. Given their multi-task nature, Vision foundation models (VFMs) allow to go beyond such generic visual features, and can be seen as pseudo-annotators extracting diverse sets of features from a collection of inter-related tasks (objects detected, segmentation maps, scene descriptions etc.). In this work, we propose PAN-RSVQA, a new method combining a VFM and its pseudo-annotations with RSVQA by leveraging a transformer-based multi-modal encoder. These pseudoannotations bring diverse, naturally interpretable visual cues, as they are aligned with how humans reason about images: therefore, PAN-RSVQA not only exploits largescale training of VFMs but also enables accurate and interpretable RSVQA. Experiments on two datasets show results on par with the state-of-the-art while enabling enhanced interpretation of the model predictions, which we analyze via sample visual perturbations and ablations of the role of each pseudo-annotator. In addition, PAN-RSVQA is modular and easily extendable to new pseudo-annotators from other VFMs."
+  },
+  {
+    "paperId": "7c7934ae8f6275ba20ee25e381b50c63e25e92c7",
+    "url": "https://www.semanticscholar.org/paper/7c7934ae8f6275ba20ee25e381b50c63e25e92c7",
+    "title": "LiGT: layout-infused generative transformer for visual question answering on Vietnamese receipts",
+    "venue": "International Journal on Document Analysis and Recognition",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.19202, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-02-26",
+    "authors": [
+      {
+        "authorId": "2281821975",
+        "name": "Thanh-Phong Le"
+      },
+      {
+        "authorId": "2375139499",
+        "name": "Trung Phan"
+      },
+      {
+        "authorId": "2265729552",
+        "name": "Nghia Hieu Nguyen"
+      },
+      {
+        "authorId": "2283106120",
+        "name": "Kiet Van Nguyen"
+      }
+    ],
+    "abstract": "Document visual question answering (document VQA) challenges multimodal systems to holistically handle textual, layout, and visual modalities to provide appropriate answers. Document VQA has gained popularity in recent years due to the increasing amount of documents and the high demand for digitization. Nonetheless, most of document VQA datasets are developed in high-resource languages such as English. In this paper, we present ReceiptVQA (ReceiptVisual Question Answering), the initial large-scale document VQA dataset in Vietnamese dedicated to receipts, a document kind with high commercial potentials. The dataset encompasses 9000+ receipt images and 60,000+ manually annotated question-answer pairs. In addition to our study, we introduce LiGT (Layout-infused Generative Transformer), a layout-aware encoder-decoder architecture designed to leverage embedding layers of language models to operate layout embeddings, minimizing the use of additional neural modules. Experiments on ReceiptVQA show that our architecture yielded promising performance, achieving competitive results compared with outstanding baselines. Furthermore, throughout analyzing experimental results, we found evident patterns that employing encoder-only model architectures has considerable disadvantages in comparison to architectures that can generate answers. We also observed that it is necessary to combine multiple modalities to tackle our dataset, despite the critical role of semantic understanding from language models. We hope that our work will encourage and facilitate future development in Vietnamese document VQA, contributing to a diverse multimodal research community in the Vietnamese language."
+  },
+  {
+    "paperId": "ddc9fcf64d9b108936b0a03f37eaf8196c8fc912",
+    "url": "https://www.semanticscholar.org/paper/ddc9fcf64d9b108936b0a03f37eaf8196c8fc912",
+    "title": "MV-CoRe: Multimodal Visual-Conceptual Reasoning for Complex Visual Question Answering",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.07023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-08-09",
+    "authors": [
+      {
+        "authorId": "2379890703",
+        "name": "Jingwei Peng"
+      },
+      {
+        "authorId": "2318280438",
+        "name": "Jie Chen"
+      },
+      {
+        "authorId": "2308100047",
+        "name": "Mateo Alejandro Rojas"
+      },
+      {
+        "authorId": "2375091085",
+        "name": "Meilin Zhang"
+      }
+    ],
+    "abstract": "Complex Visual Question Answering (Complex VQA) tasks, which demand sophisticated multi-modal reasoning and external knowledge integration, present significant challenges for existing large vision-language models (LVLMs) often limited by their reliance on high-level global features. To address this, we propose MV-CoRe (Multimodal Visual-Conceptual Reasoning), a novel model designed to enhance Complex VQA performance through the deep fusion of diverse visual and linguistic information. MV-CoRe meticulously integrates global embeddings from pre-trained Vision Large Models (VLMs) and Language Large Models (LLMs) with fine-grained semantic-aware visual features, including object detection characteristics and scene graph representations. An innovative Multimodal Fusion Transformer then processes and deeply integrates these diverse feature sets, enabling rich cross-modal attention and facilitating complex reasoning. We evaluate MV-CoRe on challenging Complex VQA benchmarks, including GQA, A-OKVQA, and OKVQA, after training on VQAv2. Our experimental results demonstrate that MV-CoRe consistently outperforms established LVLM baselines, achieving an overall accuracy of 77.5% on GQA. Ablation studies confirm the critical contribution of both object and scene graph features, and human evaluations further validate MV-CoRe's superior factual correctness and reasoning depth, underscoring its robust capabilities for deep visual and conceptual understanding."
+  },
+  {
+    "paperId": "db51507395a3954a028c7f41cc31c4a340205095",
+    "url": "https://www.semanticscholar.org/paper/db51507395a3954a028c7f41cc31c4a340205095",
+    "title": "Visual Question Answering on Remote Sensing Data",
+    "venue": "2025 International Conference on Computing, Intelligence, and Application (CIACON)",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CIACON65473.2025.11189410?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CIACON65473.2025.11189410, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-07-18",
+    "authors": [
+      {
+        "authorId": "2198009229",
+        "name": "Vishal Gour"
+      },
+      {
+        "authorId": "9190551",
+        "name": "Mousum Handique"
+      },
+      {
+        "authorId": "9328789",
+        "name": "Sourish Dhar"
+      },
+      {
+        "authorId": "2384919082",
+        "name": "Atul Ukey"
+      },
+      {
+        "authorId": "1838143645",
+        "name": "Devendra K. Jangid"
+      },
+      {
+        "authorId": "2384925878",
+        "name": "Shubham Bairwa"
+      }
+    ],
+    "abstract": "This research aims to improve Visual Question Answering systems for remote sensing data by introducing the Remote Sensing Visual Question Answering framework. Remote Sensing Visual Question Answering addresses the challenges of interpreting complex, multi-dimensional remote sensing images by providing precise answers to natural language questions. In this study, the BERT encoder is used for text embeddings, while the ResNet-152 and Swin Transformer architectures are used for feature extraction from pictures. Additionally, a bilinear attention mechanism is also incorporated to effectively fuse these embeddings, enabling the model to capture intricate relationships between visual and textual information. The proposed approaches underwent thorough evaluation on low-resolution datasets and showed significant improvements in accuracy relative to other baseline models, especially in tasks like scene categorization, object identification, and spatial reasoning. The results underscore the potential of integrating advanced deep learning architectures for remote sensing applications, paving the way for more intuitive and accessible data analysis in this domain, and highlighting future research directions in Remote Sensing Visual Question Answering systems."
+  },
+  {
+    "paperId": "1b171298bbe754424100373be9f0f4dd763ef0f1",
+    "url": "https://www.semanticscholar.org/paper/1b171298bbe754424100373be9f0f4dd763ef0f1",
+    "title": "Adaptive sparse triple convolutional attention for enhanced visual question answering",
+    "venue": "The Visual Computer",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+      "url": "",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00371-025-03812-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00371-025-03812-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-02-04",
+    "authors": [
+      {
+        "authorId": "2241671",
+        "name": "Ronggui Wang"
+      },
+      {
+        "authorId": "2375684904",
+        "name": "Hong Chen"
+      },
+      {
+        "authorId": "2109756841",
+        "name": "Juan Yang"
+      },
+      {
+        "authorId": "47936707",
+        "name": "Lixia Xue"
+      }
+    ],
+    "abstract": null
+  },
+  {
+    "paperId": "3ab08c98244824281b18a667e22778652dbdfdc1",
+    "url": "https://www.semanticscholar.org/paper/3ab08c98244824281b18a667e22778652dbdfdc1",
+    "title": "Counterfeit Answers: Adversarial Forgery against OCR-Free Document Visual Question Answering",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.04554, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-12-04",
+    "authors": [
+      {
+        "authorId": "2385461820",
+        "name": "Marco Pintore"
+      },
+      {
+        "authorId": "77543631",
+        "name": "Maura Pintor"
+      },
+      {
+        "authorId": "2257303298",
+        "name": "Dimosthenis Karatzas"
+      },
+      {
+        "authorId": "1684175",
+        "name": "B. Biggio"
+      }
+    ],
+    "abstract": "Document Visual Question Answering (DocVQA) enables end-to-end reasoning grounded on information present in a document input. While recent models have shown impressive capabilities, they remain vulnerable to adversarial attacks. In this work, we introduce a novel attack scenario that aims to forge document content in a visually imperceptible yet semantically targeted manner, allowing an adversary to induce specific or generally incorrect answers from a DocVQA model. We develop specialized attack algorithms that can produce adversarially forged documents tailored to different attackers'goals, ranging from targeted misinformation to systematic model failure scenarios. We demonstrate the effectiveness of our approach against two end-to-end state-of-the-art models: Pix2Struct, a vision-language transformer that jointly processes image and text through sequence-to-sequence modeling, and Donut, a transformer-based model that directly extracts text and answers questions from document images. Our findings highlight critical vulnerabilities in current DocVQA systems and call for the development of more robust defenses."
+  },
+  {
+    "paperId": "d55c4d7093b0e6a4645056da08b23c04bcb9461e",
+    "url": "https://www.semanticscholar.org/paper/d55c4d7093b0e6a4645056da08b23c04bcb9461e",
+    "title": "Medical visual question answering based on Transformer and Mamba fusion Architecture",
+    "venue": "Proceedings of the 4th International Conference on Biomedical and Intelligent Systems",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3745034.3745038?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3745034.3745038, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-04-11",
+    "authors": [
+      {
+        "authorId": "2375678011",
+        "name": "Liwen Zhang"
+      },
+      {
+        "authorId": "1999092",
+        "name": "Minjie Bian"
+      },
+      {
+        "authorId": "3419487",
+        "name": "Huahu Xu"
+      }
+    ],
+    "abstract": "Medical Visual Question Answering (Med-VQA) aims to analyze medical images (such as CT, MRI, X-ray) and answer relevant questions raised by users. The introduction of Transformer, deep learning has undergone tremendous changes, and it has achieved remarkable success in many fields such as natural language processing and computer vision. And it has been more commonly used in medical image analysis. Although Transformer and its variant models have been proven to be effective in many fields, the traditional Transformer architecture has a performance bottleneck in long sequence context reasoning due to the computational complexity of its attention mechanism, which is proportional to the square of the sequence length N2, limiting its scalability. On the other hand, when the same patient asks multiple questions, the questions can be viewed as a long sequence, and understanding multiple questions to give more accurate answers is necessary in Med-VQA. The Transformer-based method sometimes may not be able to give an accurate answer. Recently, Mamba, as the latest state-space model SSM, provides a better solution. However, the limitation of Mamba is that it focuses on temporal modeling, is not naturally adapted to complex multimodal interaction tasks, and is generally not as expressive as Transformer for high-dimensional data. To this end, this paper proposes a visual question answering model based on the multi-modal and multi-scale Transformer-Mamba architecture called MM-Tramba. To address the insufficient utilization of visual information in the existing Med-VQA framework, this model uses multi-scale visual feature extraction and extracts unstructured features through the SS2D module to obtain richer visual information. It then uses the Transformer and Mamba fusion architecture to fuse modal information to achieve better performance. This paper conducts multiple experiments on the benchmark datasets VQA-RAD [1] and SLAKE-EN [2]. Experimental results show that MM-Tramba is not only a powerful model with excellent performance on long sequence problems, but also helps to greatly expand the Transformer and Mamba fusion architecture in the multimodal field."
+  },
+  {
+    "paperId": "3d54b9cdd0eb889e3e2bc024a714a9ea16f4a476",
+    "url": "https://www.semanticscholar.org/paper/3d54b9cdd0eb889e3e2bc024a714a9ea16f4a476",
+    "title": "Visual Question Answering Model Using Transformer-Based Multi-Head Cross Attention Network with Optimized Gold Rush Octave Convolution Network",
+    "venue": "International Journal of Image and Graphics",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1142/s021946782750077x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/s021946782750077x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-10-28",
+    "authors": [
+      {
+        "authorId": "2389708060",
+        "name": "J. Jinu Sophia"
+      },
+      {
+        "authorId": "2388176985",
+        "name": "T. Prem Jacob"
+      },
+      {
+        "authorId": "2389689424",
+        "name": "D. Silas Stephen"
+      }
+    ],
+    "abstract": "The ability of Visual Question Answering (VQA) models to provide insightful responses to images based on their content holds the potential to completely transform machine interpretation and interaction. VQA systems face challenges due to noisy image data, making accurate question answering difficult. Several deep learning algorithms are used for predicting answers from images, but they don\u2019t yield enough outcomes. To get over these problems, this work is suggested. In this manuscript, a visual question\u2013answer model-based Transformer-Based Multi-Head Cross Attention Network with optimized Gold Rush Octave Convolution Network (T-MHCAN-OGRCNN) is proposed. To enhance VQA accuracy, three datasets are taken: VQA v2.0, OK-VQA, and FVQA, which include images with embedded questions and answers. These images often contain noise, necessitating pre-processing for improved results. Then, Task-Oriented Homogenized Automatic (TOHA) method for noise reduction is used. For word embedding, Multiscale Parallel MobileNetV3 (WE-MP-MobileNetV3) is employed. Following that, visual and textual features are extracted using Transformer-Based Multi-Head Cross Attention Network (T-MHCAN). The core VQA task is handled by a Fully Octave Convolution Network (OCNN), whose weight parameters are optimized using Gold Rush Optimizer (GRO). Therefore, this method incorporates cutting-edge strategies to improve precision and resilience of VQA systems. The suggested T-MHCAN-OGRCNN technique is implemented on Python platform. Three datasets were used to evaluate the effectiveness of the suggested T-MHCAN-OGRCNN, which achieves superior results than current techniques with 99.9% accuracy and 99.8% recall. This demonstrates approach\u2019s exceptional effectiveness and room for growth in industry."
+  },
+  {
+    "paperId": "a48016fbf6fb1898c51f4c3cd47f88a2c8206386",
+    "url": "https://www.semanticscholar.org/paper/a48016fbf6fb1898c51f4c3cd47f88a2c8206386",
+    "title": "Cascade Transformer for Hierarchical Semantic Reasoning in Text-Based Visual Question Answering",
+    "venue": "ACM Transactions on Intelligent Systems and Technology",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3729242?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3729242, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-04-17",
+    "authors": [
+      {
+        "authorId": "2118635997",
+        "name": "Yuan Gao"
+      },
+      {
+        "authorId": "2357715092",
+        "name": "Dezhen Feng"
+      },
+      {
+        "authorId": "2289790366",
+        "name": "Laurance T. Yang"
+      },
+      {
+        "authorId": "2143851670",
+        "name": "Jing Yang"
+      },
+      {
+        "authorId": "2328303178",
+        "name": "Xiaowen Jiang"
+      },
+      {
+        "authorId": "2307603037",
+        "name": "Jieming Yang"
+      }
+    ],
+    "abstract": "Text-based Visual Question Answering (TextVQA) aims to answer questions by understanding scene text in images. However, many current methods overly depend on the accuracy of OCR systems, while overlooking the significance of visual objects. They tend to perform poorly when the question involves the relationships between visual objects and scene text. To address the above issues, we focus on raising the status of visual objects and innovatively propose a hierarchical semantic reasoning network (CT-HSR) based on the cascade transformer architecture, achieving fine-grained cross-modal reasoning and visual semantic enhancement. Specifically, the visual representations containing rich semantic information of the question modality are obtained through the cross-modal transformer-based vision-language pre-training model firstly. Then, the uni-modal transformer for unified modality encoding module is utilized to capture visual objects that are more semantically related to OCR texts. In addition, we further alleviate the cross-modal noise interference through the feature filtering strategy. Finally, we better align the three modalities by introducing TextVQA pre-training tasks, and generate prediction answers through multi-step iterative prediction during fine-tuning. Extensive experiments on the TextVQA, ST-VQA and OCR-VQA datasets have demonstrated the effectiveness of our proposed model compared to the state-of-the-art methods. The code will be released at https://github.com/FTFWO/CT-HSR."
+  },
+  {
+    "paperId": "e13fc0ef25054b0019d7476d58c5fa7fb5501ba6",
+    "url": "https://www.semanticscholar.org/paper/e13fc0ef25054b0019d7476d58c5fa7fb5501ba6",
+    "title": "A multimodal transformer-based visual question answering method integrating local and global information",
+    "venue": "PLoS ONE",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC12220993, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-07-02",
+    "authors": [
+      {
+        "authorId": "2356654668",
+        "name": "Cuiyang Huang"
+      },
+      {
+        "authorId": "2370080274",
+        "name": "Zihan Hu"
+      }
+    ],
+    "abstract": "Addressing the limitations in current visual question answering (VQA) models face limitations in multimodal feature fusion capabilities and often lack adequate consideration of local information, this study proposes a multimodal Transformer VQA network based on local and global information integration (LGMTNet). LGMTNet employs attention on local features within the context of global features, enabling it to capture both broad and detailed image information simultaneously, constructing a deep encoder-decoder module that directs image feature attention based on the question context, thereby enhancing visual-language feature fusion. A multimodal representation module is then designed to focus on essential question terms, reducing linguistic noise and extracting multimodal features. Finally, a feature aggregation module concatenates multimodal and question features to deepen question comprehension. Experimental results demonstrate that LGMTNet effectively focuses on local image features, integrates multimodal knowledge, and enhances feature fusion capabilities."
+  },
+  {
+    "paperId": "9ac77ad18d2172d3abda5940090481e21d4edf85",
+    "url": "https://www.semanticscholar.org/paper/9ac77ad18d2172d3abda5940090481e21d4edf85",
+    "title": "A Swin-Transformer enhanced LLM framework for medical visual question answering",
+    "venue": "International Conference on Signal Processing and Neural Network Applications",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.3094466?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.3094466, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-12-18",
+    "authors": [
+      {
+        "authorId": "2238730214",
+        "name": "Zixuan Shu"
+      },
+      {
+        "authorId": "2357218838",
+        "name": "Luping Zhou"
+      }
+    ],
+    "abstract": "Medical Visual Question Answering (VQA) is a hybrid learning task that integrates computer vision (CV) and natural language processing (NLP) to generate accurate answers to medical questions based on medical images. With the rapid advancement of medical AI, medical VQA has emerged as a research hotspot due to its significant potential. However, medical images differ substantially from natural images, possessing unique properties that render direct application of general-domain VQA methods ineffective, leading to performance degradation. Thus, adapting and improving VQA techniques for the medical domain is essential. Recent progress in large language models (LLMs) has demonstrated strong capabilities in language generation, comprehension, and analysis, enabling effective handling of multi-modal tasks. Studies have shown that LLMs can successfully integrate visual and textual features, producing reliable answers for medical VQA. This work explores the potential of leveraging LLMs in this context. We propose a novel LLM-based framework using the Llama3.1-8B model as the backbone. Evaluations on the MIMICCXR-VQA dataset, compared against multiple baselines. Notably, our approach suppressed 4.9% accuracy and 0.8 BLEU1 score on close-ended, open-ended data respectively, which demonstrated the effectiveness of our approach in medical image recognition, natural language understanding, and accurate answer generation"
+  },
+  {
+    "paperId": "a8c0dbd4a5b2fea105546154db2030f80d036d19",
+    "url": "https://www.semanticscholar.org/paper/a8c0dbd4a5b2fea105546154db2030f80d036d19",
+    "title": "RPR-MCAoAN: A Transformer-Based Co-attention Network with Relative Positional Representations for Visual Question Answering",
+    "venue": "International Workshop on Multi-disciplinary Trends in Artificial Intelligence",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-981-95-4963-4_30?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-981-95-4963-4_30, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": null,
+    "authors": [
+      {
+        "authorId": "2403975780",
+        "name": "Pham Hoai Nhan"
+      },
+      {
+        "authorId": "2270691609",
+        "name": "T. Bao"
+      },
+      {
+        "authorId": "2331130636",
+        "name": "N. M. Hai"
+      }
+    ],
+    "abstract": null
+  },
+  {
+    "paperId": "ce9218c0993516a88fecc3c7fe98f768b98100d9",
+    "url": "https://www.semanticscholar.org/paper/ce9218c0993516a88fecc3c7fe98f768b98100d9",
+    "title": "MedFuseT: A Transformer-Based Model for Advancing Medical Visual Question Answering",
+    "venue": "IEEE Access",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACCESS.2026.3661875?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACCESS.2026.3661875, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": null,
+    "authors": [
+      {
+        "authorId": "2403078478",
+        "name": "Hamza Mbarek"
+      },
+      {
+        "authorId": "2409721213",
+        "name": "Omar Elharrouss"
+      },
+      {
+        "authorId": "2344262300",
+        "name": "Hela Mahersia"
+      },
+      {
+        "authorId": "2271228332",
+        "name": "N. Litayem"
+      }
+    ],
+    "abstract": "As medicine and healthcare continue to evolve, Visual Question Answering (VQA) has emerged as an important application of artificial intelligence. In the medical domain, VQA exploits deep learning to support practitioners in making more accurate diagnoses, enriches medical education through interactive learning, and enables deeper analysis of complex clinical data. This paper presents MedFuseT, a novel Transformer-based multimodal framework for Med-VQA. MedFuseT integrates EfficientNet for image feature extraction, BERT+LSTM for text encoding, and a Transformer fusion module for cross-modal interactions. We evaluated MedFuseT across three widely used Med-VQA datasets: VQA-RAD, PathVQA, and SLAKE. Experimental results demonstrate that MedFuseT outperforms state-of-the-art methods, achieving the highest overall accuracy on VQA-RAD (83.91%) and PathVQA (93.18%), while delivering competitive performance on SLAKE (82.65%). Future work will focus on integrating external medical knowledge to further improve efficiency and extend the capabilities of MedFuseT. The source code is available at: https://github.com/hamzambarek-dev/MedFuseT"
+  },
+  {
+    "paperId": "78afef76d8f23ed2a28ea7879bd9a0fba455a81a",
+    "url": "https://www.semanticscholar.org/paper/78afef76d8f23ed2a28ea7879bd9a0fba455a81a",
+    "title": "Extending Learning-by-Asking to Real-World Visual Question Answering",
+    "venue": "2025 IEEE International Conference on Contemporary Computing and Communications (InC4)",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/InC465408.2025.11256379?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/InC465408.2025.11256379, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-03-14",
+    "authors": [
+      {
+        "authorId": "2395926464",
+        "name": "Sunil Netra"
+      },
+      {
+        "authorId": "2395921204",
+        "name": "Anil Vijarnia"
+      },
+      {
+        "authorId": "2390640287",
+        "name": "Satish Bhambri"
+      },
+      {
+        "authorId": "143898226",
+        "name": "Pranav Malhotra"
+      }
+    ],
+    "abstract": "Learning-by-Asking (LBA) is an interactive learning framework that enhances sample efficiency in Visual Question Answering (VQA) tasks by allowing models to actively generate and pose questions during training. This process mimics human curiosity-driven learning, leading to more effective knowledge acquisition. Previous studies have demonstrated LBA\u2019s success in structured, synthetic environments such as CLEVR, where questions follow predefined logical patterns. However, its applicability to real-world datasets, which contain more diverse and complex natural images, remains largely unexplored. In this paper, we extend LBA to large-scale real-world datasets such as VQA v2 and GQA by integrating transformer-based question generation models, including GPT and T5, to produce semantically rich and contextually relevant questions. Additionally, we employ curriculum learning techniques to prioritize the selection of the most informative questions, optimizing the learning process. Through extensive experimentation, we assess LBA\u2019s ability to generalize beyond synthetic settings, comparing its performance against traditional supervised learning approaches. Our findings suggest that LBA maintains its effectiveness in real-world scenarios by improving sample efficiency and enhancing model robustness. However, challenges remain in ensuring question diversity, mitigating biases, and addressing ambiguities in natural image datasets. Future work could further refine LBA by incorporating human-in-the-loop feedback mechanisms and exploring open-world generalization techniques."
+  },
+  {
+    "paperId": "356fee1622418c881ffb1fc4cf352832c36da061",
+    "url": "https://www.semanticscholar.org/paper/356fee1622418c881ffb1fc4cf352832c36da061",
+    "title": "Hierarchical Modeling for Medical Visual Question Answering with Cross-Attention Fusion",
+    "venue": "Applied Sciences",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.03135, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-04-04",
+    "authors": [
+      {
+        "authorId": "2364349341",
+        "name": "Junkai Zhang"
+      },
+      {
+        "authorId": "2156072001",
+        "name": "Bin Li"
+      },
+      {
+        "authorId": "2239148536",
+        "name": "Shoujun Zhou"
+      }
+    ],
+    "abstract": "Medical Visual Question Answering (Med-VQA) is designed to accurately answer medical questions by analyzing medical images when given both a medical image and its corresponding clinical question. Designing the MedVQA system holds profound importance in assisting clinical diagnosis and enhancing diagnostic accuracy. Building upon this foundation, Hierarchical Medical VQA extends Medical VQA by organizing medical questions into a hierarchical structure and making level-specific predictions to handle fine-grained distinctions. Recently, many studies have proposed hierarchical Med-VQA tasks and established datasets. However, several issues still remain: (1) imperfect hierarchical modeling leads to poor differentiation between question levels, resulting in semantic fragmentation across hierarchies. (2) Excessive reliance on implicit learning in Transformer-based cross-modal self-attention fusion methods, which can obscure crucial local semantic correlations in medical scenarios. To address these issues, this study proposes a Hierarchical Modeling for Medical Visual Question Answering with Cross-Attention Fusion (HiCA-VQA) method. Specifically, the hierarchical modeling includes two modules: Hierarchical Prompting for fine-grained medical questions and Hierarchical Answer Decoders. The hierarchical prompting module pre-aligns hierarchical text prompts with image features to guide the model in focusing on specific image regions according to question types, while the hierarchical decoder performs separate predictions for questions at different levels to improve accuracy across granularities. The framework also incorporates a cross-attention fusion module where images serve as queries and text as key-value pairs. This approach effectively avoids the irrelevant signals introduced by global interactions while achieving lower computational complexity compared to global self-attention fusion modules. Experiments on the Rad-Restruct benchmark demonstrate that the HiCA-VQA framework outperforms existing state-of-the-art methods in answering hierarchical fine-grained questions, especially achieving an 18 percent improvement in the F1 score. This study provides an effective pathway for hierarchical visual question answering systems, advancing medical image understanding."
+  },
+  {
+    "paperId": "1d8099b5bf0e5454714b89823f627ce478522485",
+    "url": "https://www.semanticscholar.org/paper/1d8099b5bf0e5454714b89823f627ce478522485",
+    "title": "Visual Question Answering and XAI: Multimodal Approach for Automatic Diagnosis from Lung Radiographs",
+    "venue": "International Symposium on Computers and Communications",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISCC65549.2025.11326236?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISCC65549.2025.11326236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-07-02",
+    "authors": [
+      {
+        "authorId": "2213802377",
+        "name": "Antonio Agliata"
+      },
+      {
+        "authorId": "1785624",
+        "name": "Vittorio Bil\u00f2"
+      },
+      {
+        "authorId": "2404521079",
+        "name": "Caiazzo Mariano"
+      },
+      {
+        "authorId": "2299540899",
+        "name": "A. Caruso"
+      },
+      {
+        "authorId": "2247837168",
+        "name": "A. Ciaramella"
+      },
+      {
+        "authorId": "10402205",
+        "name": "E. D. Nardo"
+      },
+      {
+        "authorId": "2328674026",
+        "name": "Antonio Pilato"
+      },
+      {
+        "authorId": "2328672607",
+        "name": "Sorrentino Mariacarmen"
+      },
+      {
+        "authorId": "2999568",
+        "name": "Cosimo Vinci"
+      }
+    ],
+    "abstract": "Respiratory diseases are among the leading causes of morbidity worldwide, making timely and accurate diagnosis essential. However, interpreting chest X-rays is challenging due to the variability of pathological manifestations and the subjectivity of human analysis. In this study, we propose a multimodal approach that integrates automated image analysis with textual clinical data, leveraging a Visual Question Answering (VQA)based architecture and a text generation model for diagnostic report production. The use of Grad-CAM enhances the interpretability of the system by highlighting the most relevant image regions for diagnosis. The model was trained on a balanced dataset obtained by merging three sources-Lung X-ray Data, NIH Chest X-rays, and Chest X-Ray Images-ensuring fair classification across Normal and Pneumonia categories. The pipeline includes visual feature extraction using a Vision Transformer (ViT), automatic pathology classification, and diagnostic report generation with an advanced language model. Results indicate a significant improvement in diagnostic accuracy compared to traditional methods, supported by key performance metrics such as accuracy 95.3%, sensitivity, specificity, and F1-score. Furthermore, integrating the system into an interactive web app facilitates clinical adoption, enhancing diagnostic efficiency and supporting personalized management of pulmonary diseases."
+  },
+  {
+    "paperId": "f29be67a572ab15235e66c6ce72607c30c101623",
+    "url": "https://www.semanticscholar.org/paper/f29be67a572ab15235e66c6ce72607c30c101623",
+    "title": "MLP-Based Vision Language Pre-Training for Medical Visual Question Answering",
+    "venue": "IEEE International Conference on Bioinformatics and Biomedicine",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/BIBM66473.2025.11356107?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/BIBM66473.2025.11356107, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-12-15",
+    "authors": [
+      {
+        "authorId": "2269117559",
+        "name": "Zequn Zhang"
+      },
+      {
+        "authorId": "2221231272",
+        "name": "Jinlong He"
+      },
+      {
+        "authorId": "2278383802",
+        "name": "Pengfei Li"
+      }
+    ],
+    "abstract": "Medical visual question answering (VQA) aims to answer clinical questions based on medical images by integrating visual and language information. Due to the limited size of datasets used for medical VQA training, vision-language pretraining (VLP) methods based on the pretrain-finetune paradigm have emerged as the dominant solution in recent years. However, most of the current VLP methods are implemented based on the transformer architecture. The emergence of MLP architecture in the computer vision domain provides us with a novel approach for designing VLP models. In this paper, we propose the first MLP-based vision language pre-training (MBVLP), which is pretrained on three medical image captioning datasets with multiple pre-training objectives and fine-tuned on downstream medical VQA tasks. The proposed MBVLP model surpasses existing methodologies across three medical VQA datasets, achieving state-of-the-art performance."
+  },
+  {
+    "paperId": "3a5335053534c01fa0b7c891d1ec826819441d17",
+    "url": "https://www.semanticscholar.org/paper/3a5335053534c01fa0b7c891d1ec826819441d17",
+    "title": "Multi-Scale Visual Prompting for Robust Visual Question Answering in Medical Imaging",
+    "venue": "IEEE International Conference on Bioinformatics and Biomedicine",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/BIBM66473.2025.11356041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/BIBM66473.2025.11356041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-12-15",
+    "authors": [
+      {
+        "authorId": "2311359600",
+        "name": "Yang Ma"
+      },
+      {
+        "authorId": "2704179",
+        "name": "Dongang Wang"
+      },
+      {
+        "authorId": "2295157035",
+        "name": "Peilin Liu"
+      },
+      {
+        "authorId": "2145849479",
+        "name": "Michael H Barnett"
+      },
+      {
+        "authorId": "2153594644",
+        "name": "Ding Zhou"
+      },
+      {
+        "authorId": "2266598454",
+        "name": "Weidong Cai"
+      },
+      {
+        "authorId": "2281999065",
+        "name": "Chenyu Wang"
+      }
+    ],
+    "abstract": "Medical imaging inherently exhibits multi-scale characteristics, encompassing both global anatomical structures and localized pathological details. However, most existing multimodal large language models (MLLMs) for medical visual question answering (VQA) rely mainly on global features, limiting fine-grained reasoning across spatial levels. To address this, we propose MSFormer (Multi-Scale Transformer), a vision-language architecture that dynamically integrates hierarchical image features across multiple scales. MSFormer extracts multi-resolution embeddings via a vision backbone and refines them using a Multi-Scale Positional Embedding (MSPE) module to maintain spatial alignment. Its core Multi-Scale Grouped Attention (MSGA) mechanism enables learnable queries to jointly attend to features from different scales, adaptively focusing on context relevant to each question. Through contrastive pretraining, instruction tuning, and fine-tuning, MSFormer effectively aligns multi-scale visual and textual representations, substantially improving both open- and closed-ended medical VQA. Extensive experiments show that MSFormer consistently surpasses prior state-of-the-art models, underscoring the value of scale-aware visual prompting for enhanced interpretability and clinical reasoning in multimodal medical AI."
+  },
+  {
+    "paperId": "c40e5031529b44aa4044fbbdb0c08aca85008eed",
+    "url": "https://www.semanticscholar.org/paper/c40e5031529b44aa4044fbbdb0c08aca85008eed",
+    "title": "VGAT: A Cancer Survival Analysis Framework Transitioning from Generative Visual Question Answering to Genomic Reconstruction",
+    "venue": "IEEE International Conference on Multimedia and Expo",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.19367, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-03-24",
+    "authors": [
+      {
+        "authorId": "2333678811",
+        "name": "Zizhi Chen"
+      },
+      {
+        "authorId": "2256931723",
+        "name": "Minghao Han"
+      },
+      {
+        "authorId": "2108242314",
+        "name": "Xukun Zhang"
+      },
+      {
+        "authorId": "2321415850",
+        "name": "Shuwei Ma"
+      },
+      {
+        "authorId": "2254268710",
+        "name": "Tao Liu"
+      },
+      {
+        "authorId": "2363826690",
+        "name": "Xing Wei"
+      },
+      {
+        "authorId": "2340649764",
+        "name": "Lihua Zhang"
+      }
+    ],
+    "abstract": "Multimodal learning combining pathology images and genomic sequences enhances cancer survival analysis but faces clinical implementation barriers due to limited access to genomic sequencing in under-resourced regions. To enable survival prediction using only whole-slide images (WSI), we propose the Visual-Genomic Answering-Guided Transformer (VGAT), a framework integrating Visual Question Answering (VQA) techniques for genomic modality reconstruction. By adapting VQA\u2019s text feature extraction approach, we derive stable genomic representations that circumvent dimensionality challenges in raw genomic data. Simultaneously, a cluster-based visual prompt module selectively enhances discriminative WSI patches, addressing noise from unfiltered image regions. Evaluated across five TCGA datasets, VGAT outperforms existing WSI-only methods, demonstrating the viability of genomic-informed inference without sequencing. This approach bridges multimodal research and clinical feasibility in resource-constrained settings. The code link is https://github.com/CZZZZZZZZZZZZZZZZZ/VGAT."
+  },
+  {
+    "paperId": "67c750dc6ba2d17da85ef723cdcd8de818b4ae7b",
+    "url": "https://www.semanticscholar.org/paper/67c750dc6ba2d17da85ef723cdcd8de818b4ae7b",
+    "title": "Information Extraction from Makassar Culinary Images Using Vision Transformers and Cahya GPT-2 (Visual Question Answering Case Study",
+    "venue": "Indonesian Journal of Data and Science",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.56705/ijodas.v6i3.357?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.56705/ijodas.v6i3.357, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-12-31",
+    "authors": [
+      {
+        "authorId": "2402358002",
+        "name": "Tirta Chiantalia Sharief"
+      },
+      {
+        "authorId": "2212622046",
+        "name": "Hazriani"
+      },
+      {
+        "authorId": "2402363292",
+        "name": "Syamsul"
+      },
+      {
+        "authorId": "2422421366",
+        "name": "Anas"
+      },
+      {
+        "authorId": "2260047561",
+        "name": "Yuyun"
+      }
+    ],
+    "abstract": "This study examines the development of a Visual Question Answering (VQA) system to extract information from images of Makassar culinary specialties by combining the Vision Transformer (ViT) and Cahya_GPT-2 models. The main objective is to integrate visual and natural language understanding so that computers can recognize visual objects (food images) and generate relevant text descriptions. The research method uses an experimental approach with a fine-tuning process of the pre-trained ViT model as a visual encoder and Cahya_GPT-2 as a text decoder. The dataset used includes images of Makassar culinary specialties such as Coto, Konro, Pisang Epe, Barongko, and Jalangkote with question and answer (QnA) annotations. Evaluation is carried out using the ROUGE metric to assess the semantic match between the model's answers and the actual answers. The results show that the developed multimodal model is able to accurately understand the image context with an average ROUGE-L score of 0.63, indicating a good level of closeness between the model's answers and the annotations. In conclusion, the combination of ViT and Cahya_GPT-2 can be an effective approach for natural language-based visual information extraction systems, especially in the Indonesian local culinary domain"
+  },
+  {
+    "paperId": "065ef9dc912eb7a41a634e6204c0d98e0bcc9e4e",
+    "url": "https://www.semanticscholar.org/paper/065ef9dc912eb7a41a634e6204c0d98e0bcc9e4e",
+    "title": "Visual Question Answering of Plant Disease with BLIP and FLAN T5 Enhancement",
+    "venue": "2025 International Conference on Electronics, AI and Computing (EAIC)",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/EAIC66483.2025.11101289?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/EAIC66483.2025.11101289, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-06-05",
+    "authors": [
+      {
+        "authorId": "2216345378",
+        "name": "Diya Khajuria"
+      },
+      {
+        "authorId": "2079873611",
+        "name": "Arushi Sinha"
+      },
+      {
+        "authorId": "2259860807",
+        "name": "Astha Sharma"
+      },
+      {
+        "authorId": "2265952034",
+        "name": "Ashwni Kumar"
+      }
+    ],
+    "abstract": null
+  },
+  {
+    "paperId": "1305fe71115390dc38b4c748f8fff9b0862a06fa",
+    "url": "https://www.semanticscholar.org/paper/1305fe71115390dc38b4c748f8fff9b0862a06fa",
+    "title": "A medical visual question-answering model based on multi-scale feature fusion and question Feature enhancement",
+    "venue": "Multimedia Systems",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00530-025-01848-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00530-025-01848-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-05-29",
+    "authors": [
+      {
+        "authorId": "2065045127",
+        "name": "Hong Xia"
+      },
+      {
+        "authorId": "2364362115",
+        "name": "Yifan Zhang"
+      },
+      {
+        "authorId": "2266515684",
+        "name": "Hui Jia"
+      },
+      {
+        "authorId": "2261676629",
+        "name": "Yanping Chen"
+      },
+      {
+        "authorId": "2321963814",
+        "name": "Jing Xu"
+      },
+      {
+        "authorId": "2291892455",
+        "name": "Shiyong Li"
+      }
+    ],
+    "abstract": null
+  },
+  {
+    "paperId": "ffc240f8b68dae7d9aba6763d57d866571a9086d",
+    "url": "https://www.semanticscholar.org/paper/ffc240f8b68dae7d9aba6763d57d866571a9086d",
+    "title": "A Systematic Comparison of Text and Image Encoders for Visual Question Answering: From RNN to LLM-Based Representations",
+    "venue": "International Conference on Electrical and Electronics Engineering",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ELECO69582.2025.11329297?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ELECO69582.2025.11329297, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2025-11-27",
+    "authors": [
+      {
+        "authorId": "2345998192",
+        "name": "S\u00fcmeyye Z\u00fclal Dik"
+      },
+      {
+        "authorId": "2312754785",
+        "name": "Reyhan Hosavci"
+      },
+      {
+        "authorId": "2312770757",
+        "name": "Zeliha Kaya Ak\u00e7elik"
+      },
+      {
+        "authorId": "151269193",
+        "name": "Zeki Ku\u015f"
+      },
+      {
+        "authorId": "2405716126",
+        "name": "Musa Aydin"
+      }
+    ],
+    "abstract": "This study presents a systematic comparative analysis of text and image encoder combinations for Visual Question Answering (VQA) using the EasyVQA dataset. We evaluate six text encoders (ELMo, BERT, RoBERTa, T5, SBERT, LLM2Vec) paired with three image encoders (ResNet-50, DenseNet-121, ViT) under both frozen and fine-tuned training scenarios. Our two-branch architecture processes images and questions separately before concatenating embeddings for classification. Results demonstrate significant performance variations between training strategies, with fine-tuning improving average accuracy from 93% to 96%. LLM2Vec achieved perfect performance (100% accuracy) with DenseNet-121 in frozen mode, while BERT and RoBERTa showed remarkable improvements through fine-tuning, reaching perfect scores with multiple image encoders. DenseNet-121 proved most stable across configurations. These findings reveal that modern LLM-based encoders excel with minimal adaptation, while traditional Transformer models benefit substantially from task-specific fine-tuning, providing crucial guidance for multimodal system design."
+  },
+  {
+    "paperId": "aa41de6001e226542b67f1d84109f8714498a99f",
+    "url": "https://www.semanticscholar.org/paper/aa41de6001e226542b67f1d84109f8714498a99f",
+    "title": "A Lightweight and Explainable Vision-Language Framework for Crop Disease Visual Question Answering",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.05143, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2026-01-08",
+    "authors": [
+      {
+        "authorId": "2288002968",
+        "name": "Md. Zahid Hossain"
+      },
+      {
+        "authorId": "2341537787",
+        "name": "Most. Sharmin Sultana Samu"
+      },
+      {
+        "authorId": "2288113728",
+        "name": "Md. Rakibul Islam"
+      },
+      {
+        "authorId": "47450845",
+        "name": "Md. Siam Ansary"
+      }
+    ],
+    "abstract": "Visual question answering for crop disease analysis requires accurate visual understanding and reliable language generation. This work presents a lightweight vision-language framework for crop and disease identification from leaf images. The proposed approach combines a Swin Transformer vision encoder with sequence-to-sequence language decoders. A two-stage training strategy is adopted to improve visual representation learning and cross-modal alignment. The model is evaluated on a large-scale crop disease dataset using classification and natural language generation metrics. Experimental results show high accuracy for both crop and disease identification. The framework also achieves strong performance on BLEU, ROUGE and BERTScore. Our proposed models outperform large-scale vision-language baselines while using significantly fewer parameters. Explainability is assessed using Grad-CAM and token-level attribution. Qualitative results demonstrate robust performance under diverse user-driven queries. These findings highlight the effectiveness of task-specific visual pretraining for crop disease visual question answering."
+  },
+  {
+    "paperId": "41939e6f551742913fea7e5acc710410e452515f",
+    "url": "https://www.semanticscholar.org/paper/41939e6f551742913fea7e5acc710410e452515f",
+    "title": "CSAM: Capsule spatial attention mask network for visual question answering",
+    "venue": "International Journal of Multimedia Information Retrieval",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s13735-025-00394-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s13735-025-00394-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2026-01-07",
+    "authors": [
+      {
+        "authorId": "47936707",
+        "name": "Lixia Xue"
+      },
+      {
+        "authorId": "2390405041",
+        "name": "Yi Huang"
+      },
+      {
+        "authorId": "2241671",
+        "name": "Ronggui Wang"
+      },
+      {
+        "authorId": "2109756841",
+        "name": "Juan Yang"
+      }
+    ],
+    "abstract": null
+  },
+  {
+    "paperId": "d2acdf1375b0194c174d7a0953f1a7ad8adf48c3",
+    "url": "https://www.semanticscholar.org/paper/d2acdf1375b0194c174d7a0953f1a7ad8adf48c3",
+    "title": "SAR-RAG: ATR Visual Question Answering by Semantic Search, Retrieval, and MLLM Generation",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.04712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "publicationDate": "2026-02-04",
+    "authors": [
+      {
+        "authorId": "2364232693",
+        "name": "David F. Ramirez"
+      },
+      {
+        "authorId": "2364293953",
+        "name": "Timothy Overman"
+      },
+      {
+        "authorId": "1394228997",
+        "name": "Kristen Jaskie"
+      },
+      {
+        "authorId": "2086672903",
+        "name": "Joseph W. Marvin"
+      },
+      {
+        "authorId": "49413461",
+        "name": "A. Spanias"
+      }
+    ],
+    "abstract": "We present a visual-context image retrieval-augmented generation (ImageRAG) assisted AI agent for automatic target recognition (ATR) of synthetic aperture radar (SAR). SAR is a remote sensing method used in defense and security applications to detect and monitor the positions of military vehicles, which may appear indistinguishable in images. Researchers have extensively studied SAR ATR to improve the differentiation and identification of vehicle types, characteristics, and measurements. Test examples can be compared with known vehicle target types to improve recognition tasks. New methods enhance the capabilities of neural networks, transformer attention, and multimodal large language models. An agentic AI method may be developed to utilize a defined set of tools, such as searching through a library of similar examples. Our proposed method, SAR Retrieval-Augmented Generation (SAR-RAG), combines a multimodal large language model (MLLM) with a vector database of semantic embeddings to support contextual search for image exemplars with known qualities. By recovering past image examples with known true target types, our SAR-RAG system can compare similar vehicle categories, achieving improved ATR prediction accuracy. We evaluate this through search and retrieval metrics, categorical classification accuracy, and numeric regression of vehicle dimensions. These metrics all show improvements when SAR-RAG is added to an MLLM baseline method as an attached ATR memory bank."
+  }
+]
